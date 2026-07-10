@@ -2,6 +2,6 @@
     "objectscript.conn": {
         "server": "iris",
         "ns": "%SYS",
-        "active": true
+        "active": false
     }
 }
